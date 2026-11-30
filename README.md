@@ -8,4 +8,3 @@
 
 ### 📱Welcomed to contact and discuss with me:  email: qianbiaozhao92@gmail.com
 
-![Github Stats](https://github-readme-stats.vercel.app/api?username=zhaoqianbiao&show_icons=true)
