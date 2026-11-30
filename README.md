@@ -4,8 +4,8 @@
 
 ### 🩷Loving coding, photography, cycling, and cooking.
 
-### 🎯Study CS+Economics in UIUC. Intending subfields include cybersecurity, software engineering, and human-computer interaction.
+### 🎯Study CS+Economics in UIUC. Intending subfields include cybersecurity and software engineering.
 
-### 📱Welcomed to contact and discuss with me: wechat: QuincyZ567  email: qianbiaozhao92@gmail.com
+### 📱Welcomed to contact and discuss with me:  email: qianbiaozhao92@gmail.com
 
 ![Github Stats](https://github-readme-stats.vercel.app/api?username=zhaoqianbiao&show_icons=true)
