@@ -1,10 +1,10 @@
 # ThingsRelatedToMe
 
-### 🏫UIUCer! A newcomer of GitHub since Dec, 2023, aiming to learn more from GitHub and build my own projects!
+## About Me
 
-### 🩷Loving coding, photography, cycling, and cooking.
-
-### 🎯Study CS+Economics in UIUC. Intending subfields include cybersecurity and software engineering.
-
-### 📱Welcomed to contact and discuss with me:  email: qianbiaozhao92@gmail.com
+- 🎓 Sophomore at the University of Illinois Urbana-Champaign, intending to major in Computer Science and Economics.
+- 🔍 Interested in systems security, reverse engineering, embedded systems, and aviation cybersecurity.
+- 🔧 Currently developing MouseOS, an experimental embedded application framework for the ESP32-S2.
+- 📚 Learning through hands-on experimentation and independent exploration.
+- 📷 Outside of computing, I enjoy photography, aviation, astronomy, and cooking.
 
